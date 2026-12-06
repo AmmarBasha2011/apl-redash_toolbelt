@@ -1,0 +1,20 @@
+{
+  "name": "redash_toolbelt",
+  "package": "redash-toolbelt",
+  "version": "1.0.0",
+  "title": "مكتبة redash_toolbelt — مكتبة redash_toolbelt للغة APL للغة APL",
+  "description": "مكتبة redash_toolbelt للغة APL. كلمات عربية للغة APL تلف حزمة redash_toolbelt.",
+  "entry": "redash_toolbelt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "redash-toolbelt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "redash_toolbelt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-redash_toolbelt"
+}
